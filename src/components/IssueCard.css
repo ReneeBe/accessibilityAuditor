@@ -1,0 +1,60 @@
+.issue-card {
+  border-radius: 6px;
+  padding: 12px 16px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid transparent;
+}
+
+.issue-card--error {
+  border-left-color: #dc2626;
+}
+
+.issue-card--warning {
+  border-left-color: #d97706;
+}
+
+.issue-card__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.issue-card__rule {
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 0.8rem;
+  color: #1e293b;
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.issue-card__wcag {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.issue-card__line {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.issue-card__message {
+  font-size: 0.875rem;
+  color: #1e293b;
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+
+.issue-card__impact {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+  font-style: italic;
+}

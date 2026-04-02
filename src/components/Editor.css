@@ -1,0 +1,75 @@
+.editor-pane {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-right: 1px solid #e2e8f0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.editor-pane__header {
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+
+.editor-pane__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 4px;
+}
+
+.editor-pane__subtitle {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.editor-pane__editor-wrapper {
+  flex: 1;
+  overflow: hidden;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.editor-pane__editor-wrapper .cm-editor {
+  height: 100%;
+  font-size: 0.875rem;
+}
+
+.editor-pane__editor-wrapper .cm-scroller {
+  overflow: auto;
+}
+
+.editor-pane__footer {
+  padding: 12px 16px;
+  display: flex;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.editor-pane__analyze-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 24px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.editor-pane__analyze-btn:hover {
+  background: #1d4ed8;
+}
+
+.editor-pane__analyze-btn:active {
+  background: #1e40af;
+}
+
+.editor-pane__analyze-btn:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}

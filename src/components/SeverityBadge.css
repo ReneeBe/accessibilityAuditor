@@ -1,0 +1,19 @@
+.severity-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.severity-badge--error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.severity-badge--warning {
+  background-color: #fef3c7;
+  color: #92400e;
+}
